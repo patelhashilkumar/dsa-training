@@ -11,17 +11,17 @@
 <i>Problem links and notes collected while practising.</i></p>
 
 <p align="center">
-  <a href="Notes.md"><b>📓 Open the notes</b></a>
+  <a href="Notes.md"><b>Open the notes</b></a>
 </p>
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 📓 What is here
+## What is here
 
 [`Notes.md`](Notes.md) holds the problems I have worked on, with links.
 
----
+<p align="center"><img src="docs/assets/divider.svg" alt="" width="100%"></p>
 
-## 🔗 Related
+## Related
 
 My submitted solutions are in [neetcode-submissions](https://github.com/patelhashilkumar/neetcode-submissions).
